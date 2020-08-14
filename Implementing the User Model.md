@@ -215,3 +215,5 @@ curl -X PUT -H 'Content-Type: application/json' -d '{"email": "test2@test.com", 
 curl -X DELETE http://localhost:3000/users/<user id>
 curl -X POST -H 'Content-Type: application/json' -d '{"email": "test2@test.com", "password": "1234"}' http://localhost:3000/users/authenticate
 ```
+
+**>> Next step:** [API Authentication](/ultimagriever/noders-v2/wiki/API-Authentication)

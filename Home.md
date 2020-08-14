@@ -29,3 +29,4 @@ at any point of this tutorial. I will try to answer them as soon as possible.
 1. [Connect to a Database](/ultimagriever/noders-v2/wiki/Connect-to-a-Database)
 1. [Mongoose Models](/ultimagriever/noders-v2/wiki/Mongoose-Models)
 1. [Implementing the User Model](/ultimagriever/noders-v2/wiki/Implementing-the-User-Model)
+1. [API Authentication](/ultimagriever/noders-v2/wiki/API-Authentication)
