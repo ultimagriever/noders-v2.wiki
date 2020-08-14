@@ -84,3 +84,5 @@ module.exports = User;
 
 Now that the model is created, we can use it to interact with the database,
 creating, retrieving, updating and deleting users.
+
+**>> Next step:** [Implementing the User Model](/ultimagriever/noders-v2/wiki/Implementing-the-User-Model)
