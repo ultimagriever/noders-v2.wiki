@@ -16,3 +16,4 @@ This version will have updated libraries and technologies, such as [Docker](http
 1. [Package Manager](/ultimagriever/noders-v2/wiki/Package-Manager)
 1. [Introduction to Express](/ultimagriever/noders-v2/wiki/Introduction-to-Express)
 1. [Using Docker Compose](/ultimagriever/noders-v2/wiki/Using-Docker-Compose)
+1. [Introduction to Middlewares](/ultimagriever/noders-v2/wiki/Introduction-to-Middlewares)

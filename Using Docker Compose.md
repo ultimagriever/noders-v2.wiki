@@ -92,3 +92,5 @@ services:
 ```bash
 docker-compose down
 ```
+
+**>> Next page:** [Introduction to Middlewares](/ultimagriever/noders-v2/wiki/Introduction-to-Middlewares)
