@@ -48,3 +48,5 @@ as a volume to a path in the container (`/usr/src/app`)
 What this command does is pretty much mirror your project root contents
 into a `/usr/src/app` directory in the container, execute the command
 passed to it and die upon finishing execution.
+
+**>> Next step:** [Writing your first Dockerfile](/ultimagriever/noders-v2/wiki/Writing-your-first-Dockerfile)

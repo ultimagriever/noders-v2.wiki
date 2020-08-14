@@ -12,3 +12,4 @@ This version will have updated libraries and technologies, such as [Docker](http
 
 1. [Installation](/ultimagriever/noders-v2/wiki/Installation)
 1. [Getting Started](/ultimagriever/noders-v2/wiki/Getting-Started)
+1. [Writing your first Dockerfile](/ultimagriever/noders-v2/wiki/Writing-your-first-Dockerfile)
