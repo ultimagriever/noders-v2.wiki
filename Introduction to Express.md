@@ -54,6 +54,11 @@ curl http://localhost:3300
 This works because we have instructed the app to listen to any `GET` requests
 going to `/` and respond all such requests with `Hello World!`.
 
+To stop your container, run `docker stop nodersv2`. It will stay available
+to start again should you need. However, it won't reflect your newer builds.
+If you want your container to reflect your builds, you have to remove the container
+once it's stopped, by running `docker rm nodersv2`.
+
 ##### Arrow functions
 
 JavaScript has two possible syntaxes for anonymous functions: `function() {}`
@@ -77,3 +82,5 @@ can also be written like this:
 
 This is used mostly when declaring variable functions or passing them as
 arguments to other functions, like we did in the example.
+
+**>> Next step:** [Using Docker Compose](/ultimagriever/noders-v2/wiki/Using-Docker-Compose)
