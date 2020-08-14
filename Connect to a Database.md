@@ -198,3 +198,5 @@ calls that will be executed in succession.
 If there are any runtime errors along the way, they will be caught and
 handled by the function passed to the `.catch()` method, acting very
 similarly to a try-catch block.
+
+**>> Next step:** [Mongoose Models](/ultimagriever/noders-v2/wiki/Mongoose-Models)
