@@ -46,3 +46,5 @@ Once your image is built and tagged, you can run it using `docker run`:
 ```bash
 docker run -it --rm nodersv2:latest
 ```
+
+**>> Next step:** [Package Manager](/ultimagriever/noders-v2/wiki/Package-Manager)
