@@ -12,7 +12,7 @@ Instead of just printing `Hello World!` to the page, let's have our application
 listen to HTTP requests and respond with `Hello World!` when accessed.
 
 ```bash
-nano index.js
+nano src/app.js
 ```
 
 ```javascript
@@ -22,6 +22,16 @@ const express = require('express');
 const app = express();
 
 app.get('/', (req, res) => res.send('Hello World!'));
+
+module.exports = app;
+```
+
+```bash
+nano src/index.js
+```
+
+```javascript
+const app = require('./app');
 
 app.listen(3000, () => console.log('Express listening on port 3000'));
 ```

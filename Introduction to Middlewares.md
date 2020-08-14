@@ -193,3 +193,5 @@ app.use(morgan('combined'));
 
 In this example, we are using the [Morgan](http://expressjs.com/en/resources/middleware/morgan.html)
 middleware, a simple request logging library.
+
+**>> Next step:** [Connect to a Database](/ultimagriever/noders-v2/wiki/Connect-to-a-Database)

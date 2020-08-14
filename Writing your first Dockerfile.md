@@ -22,11 +22,11 @@ FROM node:lts-alpine
 # anything, but it's a pattern to set it as /usr/src/app
 WORKDIR /usr/src/app
 
-# Copy the index.js file to the container.
-COPY index.js .
+# Copy the source files to the container.
+COPY . ./
 
 # Run this command when executing the container.
-CMD ["node", "index.js"]
+CMD ["node", "src/index.js"]
 ```
 
 To build your image, run the following command on your terminal:

@@ -2,6 +2,15 @@ This is [Noders](/ultimagriever/noders) 2.0, a different version of the tutorial
 
 This version will have updated libraries and technologies, such as [Docker](https://docker.io), as well as deployment to AWS ECS.
 
+### Differences from v1
+
+This new version, while arguably more complex than the previous one and having
+more advanced concepts, aims to be more didactic, explaining these more complicated
+aspects in detail, so it doesn't go over people's heads.
+
+Feel free to create an issue in this repository if there are any questions
+at any point of this tutorial. I will try to answer them as soon as possible.
+
 ### Assumptions
 
 * You have basic knowledge of JavaScript
@@ -17,3 +26,4 @@ This version will have updated libraries and technologies, such as [Docker](http
 1. [Introduction to Express](/ultimagriever/noders-v2/wiki/Introduction-to-Express)
 1. [Using Docker Compose](/ultimagriever/noders-v2/wiki/Using-Docker-Compose)
 1. [Introduction to Middlewares](/ultimagriever/noders-v2/wiki/Introduction-to-Middlewares)
+1. [Connect to a Database](/ultimagriever/noders-v2/wiki/Connect-to-a-Database)

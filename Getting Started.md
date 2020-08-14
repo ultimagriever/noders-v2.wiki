@@ -15,10 +15,11 @@ cd noders-v2
 ### Hello World, containerized
 
 Inside our project root, we're going to create our first file, aptly named
-`index.js`, and print `Hello World!` to the screen.
+`src/index.js`, and print `Hello World!` to the screen.
 
 ```bash
-nano index.js
+mkdir src
+nano src/index.js
 ```
 
 ```javascript
@@ -30,11 +31,11 @@ process.exit();
 > any editor you would like to.
 
 Instead of executing the application as we would normally do, by running
-`node index.js`, we are going to run it in a Docker container. To do so,
+`node src/index.js`, we are going to run it in a Docker container. To do so,
 run the following command:
 
 ```bash
-docker run -it --rm -v $(pwd):/usr/src/app node:lts-alpine  node /usr/src/app/index.js
+docker run -it --rm -v $(pwd)/src:/usr/src/app node:lts-alpine  node /usr/src/app/index.js
 ```
 * `-it`: shorthand for `-i -t`
   * `-i` means that the container will use the host's STDIN (input) and

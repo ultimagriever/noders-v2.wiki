@@ -52,7 +52,7 @@ nano package.json
 ```json
 // ...
 "scripts": {
-  "start": "node index.js"
+  "start": "node src/index.js"
 }
 // ...
 ```
@@ -72,8 +72,7 @@ nano Dockerfile
 # ...
 WORKDIR /usr/src/app
 
-COPY package.json .
-COPY index.js .
+COPY . ./
 
 CMD ["npm", "start"]
 ```
@@ -122,7 +121,7 @@ COPY package-lock.json .
 # Install dependencies
 RUN npm install
 
-COPY index.js .
+COPY . ./
 # ...
 ```
 
