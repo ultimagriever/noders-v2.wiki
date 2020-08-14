@@ -11,3 +11,4 @@ This version will have updated libraries and technologies, such as [Docker](http
 ### Table of Contents
 
 1. [Installation](/ultimagriever/noders-v2/wiki/Installation)
+1. [Getting Started](/ultimagriever/noders-v2/wiki/Getting-Started)

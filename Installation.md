@@ -39,3 +39,5 @@ finishing execution.
 > Alpine Linux is a lightweight Linux distribution that's preferred
 > among Docker developers because it helps keep the container image size
 > down.
+
+**>> Next step:** [Getting Started](/ultimagriever/noders-v2/wiki/Getting-Started)
