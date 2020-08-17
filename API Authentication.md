@@ -180,3 +180,5 @@ curl -H 'Authorization: Bearer <token>' http://localhost:3000/users
 # This will return an error
 curl http://localhost:3000/users
 ```
+
+**>> Next step:** [Create a Todo App](/ultimagriever/noders-v2/wiki/Create-a-Todo-App)
