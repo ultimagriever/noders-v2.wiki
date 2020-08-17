@@ -51,6 +51,8 @@ nano package.json
 > The `--coverage` flag indicates that Jest will measure how much of the
 > code your test covers. It is important that, for each module that is being
 > tested, there is at least 90% of coverage to ensure it works as intended.
+> It is also important to add the `coverage` directory to your `.gitignore`
+> and `.dockerignore` files.
 
 > The `--bail` flag means that the test process will stop at the first
 > failed test.
