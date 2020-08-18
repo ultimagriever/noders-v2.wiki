@@ -95,3 +95,5 @@ This should be the approximated output once the pipeline is done executing:
 
 Codeship will automatically run a new build every time a commit is pushed
 against your GitHub repository.
+
+**>> Next step:** [Continuous Delivery and Deployment](/ultimagriever/noders-v2/wiki/Continuous-Delivery-and-Deployment)

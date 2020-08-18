@@ -34,3 +34,4 @@ at any point of this tutorial. I will try to answer them as soon as possible.
 1. [Unit Testing](/ultimagriever/noders-v2/wiki/Unit-Testing)
 1. [Integration Testing](/ultimagriever/noders-v2/wiki/Integration-Testing)
 1. [Continuous Integration](/ultimagriever/noders-v2/wiki/Continuous Integration)
+1. [Continuous Delivery and Deployment](/ultimagriever/noders-v2/wiki/Continuous-Delivery-and-Deployment)
