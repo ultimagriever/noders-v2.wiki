@@ -43,7 +43,7 @@ nano package.json
   // ...
   "scripts": {
     // ...
-    "test": "jest --coverage --bail"
+    "test": "jest src --coverage --bail"
   }
 }
 ```
@@ -274,3 +274,5 @@ Ran all test suites.
 
 Now that you know how Jest tests are written, try to obtain 100% coverage
 on the `TodoController.js` file.
+
+**>> Next step:** [Integration Testing](/ultimagriever/noders-v2/wiki/Integration-Testing)
