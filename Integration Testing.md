@@ -30,10 +30,11 @@ services:
     build:
       context: .
       args:
-        NODE_ENV: test
+        NODE_ENV: development
     command: npm run integration
-    env_file:
-      - .env.test
+    environment:
+      MONGODB_URI: mongodb://db:27017/test
+      JWT_SECRET_KEY: keyboardcatsplaying
     depends_on:
       - db
   db:
@@ -48,6 +49,10 @@ Notice that, this time, we don't have any volumes or exposed ports. This
 is because we want the test environment to be isolated, to avoid any external
 interaction from dirtying the tests.
 
+We have also set the environment directly in the file. This is because,
+in [continuous integration](/ultimagriever/noders-v2/wiki/Continuous-Integration)
+environments, there's no way we can have an `.env` file laying around.
+
 In order to run the containers in this new file, you have to point out
 the file with the `-f` flag:
 
@@ -60,20 +65,7 @@ If you run the command right now, it will throw an error saying that the
 
 ### Setting up Integration Tests
 
-Before we start writing the integration tests, some configuration must
-be set up beforehand. First of all, we need a `.env.test` file containing
-the MongoDB connection URI and the JWT secret key for encryption.
-
-```bash
-nano .env.test
-```
-
-```dotenv
-MONGODB_URI=mongodb://db:27017/test
-JWT_SECRET_KEY=keyboardcat2
-```
-
-We'll also need to place these tests separately from the unit tests, since
+We'll need to place these tests separately from the unit tests, since
 they are going to be different tests and shouldn't be executed together.
 
 ```bash
@@ -353,3 +345,5 @@ docker-compose -f docker-compose-test.yml up
 ### Exercise
 
 Try writing the integration tests for `Todo`.
+
+**>> Next step:** [Continuous Integration](/ultimagriever/noders-v2/wiki/Continuous Integration)
