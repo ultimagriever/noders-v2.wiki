@@ -346,4 +346,4 @@ docker-compose -f docker-compose-test.yml up
 
 Try writing the integration tests for `Todo`.
 
-**>> Next step:** [Continuous Integration](/ultimagriever/noders-v2/wiki/Continuous Integration)
+**>> Next step:** [Continuous Integration](/ultimagriever/noders-v2/wiki/Continuous-Integration)
