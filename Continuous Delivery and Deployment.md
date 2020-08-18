@@ -184,7 +184,7 @@ nano codeship-steps.yml
   dockercfg_service: awsdeploy_dockercfg_generator
 ```
 
-> If your image URI is <account-id>.dkr.ecr.<region>.amazonaws.com/image-name,
+> If your image URI is `<account-id>.dkr.ecr.<region>.amazonaws.com/image-name`,
 > your `registry` value will be `https://<account-id>.dkr.ecr.<region>.amazonaws.com`.
 
 #### Creating an ECS task definition
